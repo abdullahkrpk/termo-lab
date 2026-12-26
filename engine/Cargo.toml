@@ -1,0 +1,18 @@
+[package]
+name = "isi-kaybi-engine"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+description = "TS 825 / TS 2164 ısı kaybı ve tesisat hesap motoru (M1-M6 + doğalgaz)"
+license = "MIT"
+publish = false
+
+[lib]
+crate-type = ["lib", "cdylib", "staticlib"]
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[dev-dependencies]
+approx = "0.5"

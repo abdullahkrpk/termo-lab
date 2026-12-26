@@ -1,0 +1,330 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2705.56225 2748.668" width="2705.56225" height="2748.668" style="--bg:#18181B;--fg:#F4F4F5;--line:#71717A;--muted:#A1A1AA;--surface:#27272A;--border:#3F3F46;background:var(--bg)">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap');
+  text { font-family: 'Inter', system-ui, sans-serif; }
+  svg {
+    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
+    --_text:          var(--fg);
+    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
+    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
+    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
+    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
+    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
+    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
+    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
+    --_group-fill:    var(--bg);
+    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
+    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
+    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
+  }
+</style>
+<defs>
+  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
+    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
+    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+</defs>
+<g class="subgraph" data-id="AUTH" data-label="1. Kimlik Dogrulama (Login / Kayit / Sifre Sifirlama / OTP)">
+  <rect x="1126.25" y="420.90500000000003" width="1435.7952500000001" height="841.3629999999998" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="1126.25" y="420.90500000000003" width="1435.7952500000001" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="1138.25" y="434.90500000000003" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">1. Kimlik Dogrulama (Login / Kayit / Sifre Sifirlama / OTP)</text>
+</g>
+<g class="subgraph" data-id="ONBOARDING" data-label="2. Ilk Hesap Kurulumu (Onboarding)">
+  <rect x="2145.946" y="1390.5679999999998" width="241.38466666666665" height="420.2" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="2145.946" y="1390.5679999999998" width="241.38466666666665" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="2157.946" y="1404.5679999999998" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">2. Ilk Hesap Kurulumu (Onboarding)</text>
+</g>
+<g class="subgraph" data-id="MAIN" data-label="3. Ana Ekran &amp; Hesaplama Calisma Alani">
+  <rect x="2034.6866666666667" y="2331.4680000000003" width="584.4639999999999" height="351.20000000000005" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="2034.6866666666667" y="2331.4680000000003" width="584.4639999999999" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="2046.6866666666667" y="2345.4680000000003" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">3. Ana Ekran &amp; Hesaplama Calisma Alani</text>
+</g>
+<g class="subgraph" data-id="PROFILE" data-label="4. Profil, Ayarlar &amp; Rehber">
+  <rect x="118.5" y="1505.0679999999998" width="987.7499999999999" height="249.40000000000003" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="118.5" y="1505.0679999999998" width="987.7499999999999" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="130.5" y="1519.0679999999998" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">4. Profil, Ayarlar &amp; Rehber</text>
+</g>
+<g class="subgraph" data-id="ADMIN_SYS" data-label="5. Kontrol Paneli (Sadece Admin) &amp; Ozel Mail Motoru">
+  <rect x="1099.36225" y="1858.7679999999998" width="506.0308333333333" height="368.40000000000003" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="1099.36225" y="1858.7679999999998" width="506.0308333333333" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="1111.36225" y="1872.7679999999998" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">5. Kontrol Paneli (Sadece Admin) &amp; Ozel Mail Motoru</text>
+</g>
+<polyline class="edge" data-from="START" data-to="AUTH_CHK" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="2173.809,93.80000000000001 2173.809,141.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="AUTH_CHK" data-to="LOGIN" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="Hayir" points="2143.6748333333335,292.47083333333336 2143.6748333333335,334.605 1931.7809166666666,334.605 1931.7809166666666,464.90500000000003" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="AUTH_CHK" data-to="ONB_CHK" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="Evet" points="2203.943166666667,292.4708333333332 2203.943166666667,402.90500000000003 2606.04525,402.90500000000003 2606.04525,1372.5679999999998 2345.652666666667,1372.5679999999998 2345.652666666666,1434.5679999999998" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="REG_OTP" data-to="ONB" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="Dogrulandi" points="2058.64575,1144.4679999999998 2058.6457499999997,1328.2679999999998 2019.1200000000001,1328.2679999999998 2019.1200000000001,1372.5679999999998 2222.361,1372.5679999999998 2222.361,1551.7679999999998 2238.173333333333,1551.7679999999998 2238.173333333333,1587.7679999999998" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="OAUTH" data-to="ONB_CHK" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="2251.6178333333337,1042.668 2251.6178333333337,1066.668 2224.11225,1066.668 2224.11225,1372.5679999999998 2294.296666666667,1372.5679999999998 2294.2966666666666,1434.5679999999998" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="LOGIN_OTP" data-to="ONB_CHK" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="Dogrulandi" points="2390.57875,1144.4679999999998 2390.5787500000006,1304.2679999999998 2348.5140833333335,1304.2679999999998 2348.5140833333335,1360.5679999999998 2319.974666666667,1360.5679999999998 2319.9746666666665,1434.5679999999998" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="ONB_CHK" data-to="HOME" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="Evet" points="2337.0933333333332,1471.4679999999998 2337.0933333333332,1483.4679999999998 2347.276,1483.4679999999998 2347.276,2245.1679999999997 2326.554333333333,2245.1679999999997 2326.554333333333,2313.468 2305.6228333333333,2313.468 2305.6228333333333,2375.4680000000003" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="WELCOME_MAIL" data-to="HOME" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="2278.8326666666667,1794.7679999999998 2278.8326666666667,2313.468 2279.0425,2313.468 2279.0425,2375.4680000000003" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="HOME" data-to="PROF" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="Ust Bar: Profil" points="2292.3326666666667,2412.3680000000004 2292.3326666666667,2700.668 96.49999999999977,2700.668 96.49999999999977,1487.068 691.6619999999996,1487.068 691.6619999999998,1549.068" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="LOGOUT" data-to="LOGIN" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1041.4875,1687.7679999999998 1041.4875,1828.7679999999998 1116.25,1828.7679999999998 1116.25,402.905 1911.6604166666668,402.905 1911.6604166666666,464.905" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="SETTINGS" data-to="LOGIN" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="Hesap Sil / Tumunden Cikis" points="546.6484999999999,1755.368 546.6484999999999,2656.3679999999995 108.5,2656.3679999999995 108.5,390.905 1891.5399166666668,390.905 1891.5399166666666,464.905" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="GUIDE" data-to="ADMIN" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="Destek / Hata Talebi" points="836.6754999999998,1738.468 836.6754999999998,1840.7679999999998 1264.5302499999998,1840.7679999999998 1264.5302499999998,1902.7679999999998" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="ADMIN" data-to="NOTIF" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="Uygulama Ici Bildirim / Banner" points="1214.8075833333332,2007.2679999999998 1214.8075833333332,2313.468 2127.902,2313.468 2127.902,2460.3680000000004" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="REG_MAIL" data-to="MAIL_ENGINE" data-style="dotted" data-arrow-start="false" data-arrow-end="true" points="1658.79925,1042.668 1658.79925,1054.668 1454.6890833333334,1054.668 1454.6890833333334,2087.5679999999998 1442.4480833333334,2087.5679999999998 1442.4480833333334,2123.5679999999998" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="LOGIN_MAIL" data-to="MAIL_ENGINE" data-style="dotted" data-arrow-start="false" data-arrow-end="true" points="1919.6848333333332,1042.668 1919.6848333333332,1054.668 1892.1792500000001,1054.668 1892.1792500000001,1840.7679999999998 1540.4114166666666,1840.7679999999998 1540.4114166666668,2123.5679999999998" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="FP_MAIL" data-to="MAIL_ENGINE" data-style="dotted" data-arrow-start="false" data-arrow-end="true" points="1216.5013333333334,940.8679999999999 1216.5013333333334,952.8679999999999 1170.39375,952.8679999999999 1170.39375,1828.7679999999998 1184.0547083333333,1828.7679999999998 1184.0547083333333,1828.7679999999998 1423.69825,1828.7679999999998 1423.69825,2087.5679999999998 1393.4664166666666,2087.5679999999998 1393.4664166666666,2123.5679999999998" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="WELCOME_MAIL" data-to="MAIL_ENGINE" data-style="dotted" data-arrow-start="false" data-arrow-end="true" points="2220.389333333333,1794.7679999999998 2220.389333333333,1828.7679999999998 1634.442833333333,1828.7679999999998 1634.442833333333,1828.7679999999998 1491.4297499999996,1828.7679999999998 1491.4297499999996,2123.5679999999998" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="LOGIN" data-to="REG" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="Kayit Ol" points="1911.6604166666666,501.80500000000006 1911.6604166666666,537.8050000000001 1943.112,537.8050000000001 1943.112,697.3500833333334" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="REG" data-to="REG_MAIL" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="E-posta ile Kayit" points="1903.7633333333333,784.9500833333333 1903.7633333333333,851.068 1654.8532500000001,851.068 1654.8532500000001,952.8679999999999 1658.79925,952.8679999999999 1658.79925,988.8679999999999" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="REG_MAIL" data-to="REG_OTP" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1730.0865833333332,1042.668 1730.0865833333332,1066.668 2058.64575,1066.668 2058.64575,1090.668" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="LOGIN" data-to="OAUTH" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="Google ile Devam Et" points="1938.4877500000002,501.80500000000006 1938.4877500000002,513.8050000000001 2315.407833333333,513.8050000000001 2315.407833333333,952.8679999999999 2292.9425,952.8679999999999 2292.9425,988.8679999999999" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="REG" data-to="OAUTH" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="Google ile Devam Et" points="1982.4606666666668,784.9500833333333 1982.4606666666668,875.068 2210.293166666667,875.068 2210.293166666667,988.8679999999999" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="LOGIN" data-to="VER_CHK" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="E-posta + Sifre Dogru" points="1898.24675,501.80500000000006 1898.24675,525.8050000000001 1634.079,525.8050000000001 1634.0790000000002,618.105" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="VER_CHK" data-to="REG_MAIL" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="Hayir" points="1599.2518333333333,792.2408333333331 1599.2518333333333,863.068 1730.3929166666667,863.068 1730.3929166666667,952.8679999999999 1730.0865833333332,952.8679999999999 1730.0865833333332,988.8679999999999" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="VER_CHK" data-to="LOGIN_MAIL" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="Evet" points="1668.9061666666666,792.2408333333335 1668.9061666666666,839.068 1949.4005,839.068 1949.4004999999997,988.8679999999999" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="LOGIN_MAIL" data-to="LOGIN_OTP" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1979.1161666666667,1042.668 1979.1161666666667,1054.668 2390.57875,1054.668 2390.57875,1090.668" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="LOGIN" data-to="FP_EMAIL" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="Sifremi Unuttum" points="1884.8330833333334,501.80500000000006 1884.8330833333334,513.8050000000001 1253.627,513.8050000000001 1253.627,697.3500833333334" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="FP_EMAIL" data-to="FP_MAIL" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1253.627,751.1500833333333 1253.627,887.068" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="FP_MAIL" data-to="FP_CODE" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1290.7526666666668,940.8679999999999 1290.7526666666668,952.8679999999999 1336.86025,952.8679999999999 1336.86025,988.8679999999999" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="FP_CODE" data-to="FP_NEW" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="Kod Gecerli" points="1336.86025,1042.668 1336.86025,1066.668 1574.048,1066.668 1574.048,1156.4679999999998 1582.3198333333335,1156.4679999999998 1582.3198333333335,1192.4679999999998" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="FP_NEW" data-to="LOGIN" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="Sifre Guncellendi
+(Ekran Kapanir)" points="1656.5711666666666,1192.4679999999998 1656.5711666666666,1156.4679999999998 1814.8379166666668,1156.4679999999998 1814.8379166666668,863.068 2071.158,863.068 2071.158,525.8050000000001 1925.0740833333334,525.8050000000001 1925.0740833333334,501.80500000000006" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="ONB_CHK" data-to="ONB" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="Hayir (Ilk Hesap)" points="2302.8559999999998,1471.4679999999998 2302.8559999999998,1483.4679999999998 2276.861,1483.4679999999998 2276.861,1551.7679999999998 2261.0486666666666,1551.7679999999998 2261.0486666666666,1587.7679999999998" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="ONB" data-to="WELCOME_MAIL" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="Kaydet" points="2249.611,1624.6679999999997 2249.611,1740.9679999999998" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="HOME" data-to="CALC" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="Yeni Hesap / Proje Ac" points="2312.2679166666667,2412.3680000000004 2312.2679166666667,2424.3680000000004 2453.241666666667,2424.3680000000004 2453.241666666667,2579.068" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="HOME" data-to="NOTIF" data-style="solid" data-arrow-start="true" data-arrow-end="true" points="2272.3974166666667,2412.3680000000004 2272.3974166666667,2424.3680000000004 2205.1173333333336,2424.3680000000004 2205.1173333333336,2460.3680000000004" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" marker-start="url(#arrowhead-start)" />
+<polyline class="edge" data-from="PROF" data-to="PROF_INFO" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="691.6619999999999,1585.9679999999998 691.6619999999999,1618.418 259.58549999999997,1618.418 259.58549999999997,1650.868" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="PROF" data-to="SETTINGS" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="691.6619999999999,1585.9679999999998 691.6619999999999,1618.418 546.6484999999999,1618.418 546.6484999999999,1650.868" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="PROF" data-to="GUIDE" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="691.6619999999999,1585.9679999999998 691.6619999999999,1618.418 836.6754999999998,1618.418 836.6754999999998,1650.868" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="PROF" data-to="LOGOUT" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="691.6619999999999,1585.9679999999998 691.6619999999999,1618.418 1041.4875,1618.418 1041.4875,1650.868" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="ADMIN" data-to="MAIL_ENGINE" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="Ozel Duyuru Maili" points="1314.2529166666666,2007.2679999999998 1314.2529166666666,2087.5679999999998 1344.4847499999998,2087.5679999999998 1344.4847499999998,2123.5679999999998" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<g class="edge-label" data-from="AUTH_CHK" data-to="LOGIN" data-label="Hayir">
+  <rect x="1909.7809166666666" y="341.605" width="43.786" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="1931.6739166666666" y="356.755" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">Hayir</text>
+</g>
+<g class="edge-label" data-from="AUTH_CHK" data-to="ONB_CHK" data-label="Evet">
+  <rect x="2586.04525" y="1335.2679999999998" width="39.034000000000006" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="2605.56225" y="1350.418" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">Evet</text>
+</g>
+<g class="edge-label" data-from="REG_OTP" data-to="ONB" data-label="Dogrulandi">
+  <rect x="1984.1200000000003" y="1335.2679999999998" width="69.92200000000001" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="2019.0810000000004" y="1350.418" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">Dogrulandi</text>
+</g>
+<g class="edge-label" data-from="LOGIN_OTP" data-to="ONB_CHK" data-label="Dogrulandi">
+  <rect x="2313.5140833333335" y="1311.2679999999998" width="69.92200000000001" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="2348.4750833333333" y="1326.418" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">Dogrulandi</text>
+</g>
+<g class="edge-label" data-from="ONB_CHK" data-to="HOME" data-label="Evet">
+  <rect x="2306.5543333333335" y="2252.168" width="39.034000000000006" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="2326.0713333333333" y="2267.318" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">Evet</text>
+</g>
+<g class="edge-label" data-from="HOME" data-to="PROF" data-label="Ust Bar: Profil">
+  <rect x="55.49999999999977" y="2663.368" width="81.80200000000002" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="96.40099999999978" y="2678.518" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">Ust Bar: Profil</text>
+</g>
+<g class="edge-label" data-from="SETTINGS" data-to="LOGIN" data-label="Hesap Sil / Tumunden Cikis">
+  <rect x="36" y="1425.7679999999998" width="144.17199999999997" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="108.08599999999998" y="1440.918" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">Hesap Sil / Tumunden Cikis</text>
+</g>
+<g class="edge-label" data-from="GUIDE" data-to="ADMIN" data-label="Destek / Hata Talebi">
+  <rect x="781.1754999999998" y="1803.4679999999998" width="110.31400000000001" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="836.3324999999999" y="1818.618" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">Destek / Hata Talebi</text>
+</g>
+<g class="edge-label" data-from="ADMIN" data-to="NOTIF" data-label="Uygulama Ici Bildirim / Banner">
+  <rect x="1137.3075833333332" y="2276.168" width="154.86400000000003" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="1214.7395833333333" y="2291.318" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">Uygulama Ici Bildirim / Banner</text>
+</g>
+<g class="edge-label" data-from="LOGIN" data-to="REG" data-label="Kayit Ol">
+  <rect x="1916.612" y="544.8050000000001" width="52.696000000000005" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="1942.96" y="559.955" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">Kayit Ol</text>
+</g>
+<g class="edge-label" data-from="REG" data-to="REG_MAIL" data-label="E-posta ile Kayit">
+  <rect x="1608.85325" y="898.818" width="91.90000000000002" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="1654.80325" y="913.968" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">E-posta ile Kayit</text>
+</g>
+<g class="edge-label" data-from="LOGIN" data-to="OAUTH" data-label="Google ile Devam Et">
+  <rect x="2260.907833333333" y="707.4364999999999" width="108.53200000000002" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="2315.1738333333333" y="722.5864999999999" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">Google ile Devam Et</text>
+</g>
+<g class="edge-label" data-from="REG" data-to="OAUTH" data-label="Google ile Devam Et">
+  <rect x="2155.793166666667" y="898.818" width="108.53200000000002" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="2210.059166666667" y="913.968" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">Google ile Devam Et</text>
+</g>
+<g class="edge-label" data-from="LOGIN" data-to="VER_CHK" data-label="E-posta + Sifre Dogru">
+  <rect x="1575.079" y="544.8050000000001" width="117.44200000000004" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="1633.8" y="559.955" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">E-posta + Sifre Dogru</text>
+</g>
+<g class="edge-label" data-from="VER_CHK" data-to="REG_MAIL" data-label="Hayir">
+  <rect x="1708.3929166666667" y="898.818" width="43.786" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="1730.2859166666667" y="913.968" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">Hayir</text>
+</g>
+<g class="edge-label" data-from="VER_CHK" data-to="LOGIN_MAIL" data-label="Evet">
+  <rect x="1929.4005" y="898.818" width="39.034000000000006" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="1948.9175" y="913.968" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">Evet</text>
+</g>
+<g class="edge-label" data-from="LOGIN" data-to="FP_EMAIL" data-label="Sifremi Unuttum">
+  <rect x="1209.127" y="544.8050000000001" width="88.33600000000001" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="1253.295" y="559.955" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">Sifremi Unuttum</text>
+</g>
+<g class="edge-label" data-from="FP_CODE" data-to="FP_NEW" data-label="Kod Gecerli">
+  <rect x="1537.5480000000002" y="1102.418" width="72.89200000000001" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="1573.9940000000001" y="1117.568" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">Kod Gecerli</text>
+</g>
+<g class="edge-label" data-from="FP_NEW" data-to="LOGIN" data-label="Sifre Guncellendi
+(Ekran Kapanir)">
+  <rect x="1765.8379166666666" y="891.6680000000001" width="97.84000000000003" height="44.6" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="1814.7579166666667" y="913.9680000000001" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)"><tspan x="1814.7579166666667" dy="-3.3000000000000007">Sifre Guncellendi</tspan><tspan x="1814.7579166666667" dy="14.3">(Ekran Kapanir)</tspan></text>
+</g>
+<g class="edge-label" data-from="ONB_CHK" data-to="ONB" data-label="Hayir (Ilk Hesap)">
+  <rect x="2229.361" y="1514.4679999999996" width="94.87" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="2276.796" y="1529.6179999999997" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">Hayir (Ilk Hesap)</text>
+</g>
+<g class="edge-label" data-from="ONB" data-to="WELCOME_MAIL" data-label="Kaydet">
+  <rect x="2224.111" y="1667.6679999999997" width="50.91400000000001" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="2249.5679999999998" y="1682.8179999999998" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">Kaydet</text>
+</g>
+<g class="edge-label" data-from="HOME" data-to="CALC" data-label="Yeni Hesap / Proje Ac">
+  <rect x="2393.241666666667" y="2480.568" width="119.22400000000002" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="2452.853666666667" y="2495.7180000000003" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">Yeni Hesap / Proje Ac</text>
+</g>
+<g class="edge-label" data-from="ADMIN" data-to="MAIL_ENGINE" data-label="Ozel Duyuru Maili">
+  <rect x="1263.7529166666666" y="2050.2679999999996" width="100.21600000000004" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="1313.8609166666665" y="2065.4179999999997" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">Ozel Duyuru Maili</text>
+</g>
+<g class="node" data-id="START" data-label="Uygulama Acilisi
+(Tema + Oturum Kontrolu)" data-shape="stadium">
+  <rect x="2079.8455000000004" y="40" width="187.92699999999996" height="53.800000000000004" rx="26.900000000000002" ry="26.900000000000002" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2173.809" y="66.9" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="2173.809" dy="-3.9000000000000012">Uygulama Acilisi</tspan><tspan x="2173.809" dy="16.900000000000002">(Tema + Oturum Kontrolu)</tspan></text>
+</g>
+<g class="node" data-id="AUTH_CHK" data-label="Aktif Oturum Var mi?" data-shape="diamond">
+  <polygon points="2173.809,141.8 2264.2115000000003,232.20250000000001 2173.809,322.605 2083.4065,232.20250000000001" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2173.809" y="232.20250000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Aktif Oturum Var mi?</text>
+</g>
+<g class="node" data-id="LOGIN" data-label="LOGIN" data-shape="rectangle">
+  <rect x="1871.4194166666666" y="464.90500000000003" width="80.482" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1911.6604166666666" y="483.355" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">LOGIN</text>
+</g>
+<g class="node" data-id="REG" data-label="Kayit Ekrani (Register)
+- Google ile Devam Et
+- E-posta + Sifre
+- KVKK &amp; Kullanim Kosullari Onayi" data-shape="rectangle">
+  <rect x="1825.066" y="697.3500833333334" width="236.09199999999996" height="87.60000000000001" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1943.112" y="741.1500833333333" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="1943.112" dy="-20.8">Kayit Ekrani (Register)</tspan><tspan x="1943.112" dy="16.900000000000002">- Google ile Devam Et</tspan><tspan x="1943.112" dy="16.900000000000002">- E-posta + Sifre</tspan><tspan x="1943.112" dy="16.900000000000002">- KVKK &amp; Kullanim Kosullari Onayi</tspan></text>
+</g>
+<g class="node" data-id="REG_MAIL" data-label="Kayit Dogrulama Maili
+(Ozel Sablon: register_verify)" data-shape="rectangle">
+  <rect x="1587.5119166666668" y="988.8679999999999" width="213.862" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1694.4429166666669" y="1015.7679999999999" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="1694.4429166666669" dy="-3.9000000000000012">Kayit Dogrulama Maili</tspan><tspan x="1694.4429166666669" dy="16.900000000000002">(Ozel Sablon: register_verify)</tspan></text>
+</g>
+<g class="node" data-id="REG_OTP" data-label="6 Haneli OTP Dogrulama
+(60sn Sayac / Tekrar Gonder / Max 5 Deneme)" data-shape="rectangle">
+  <rect x="1903.1792500000001" y="1090.668" width="310.93300000000005" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2058.64575" y="1117.568" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="2058.64575" dy="-3.9000000000000012">6 Haneli OTP Dogrulama</tspan><tspan x="2058.64575" dy="16.900000000000002">(60sn Sayac / Tekrar Gonder / Max 5 Deneme)</tspan></text>
+</g>
+<g class="node" data-id="OAUTH" data-label="Google OAuth2 / OIDC
++ Mevcut E-posta Hesap Eslestirme" data-shape="rectangle">
+  <rect x="2127.6438333333335" y="988.8679999999999" width="247.94799999999995" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2251.6178333333337" y="1015.7679999999999" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="2251.6178333333337" dy="-3.9000000000000012">Google OAuth2 / OIDC</tspan><tspan x="2251.6178333333337" dy="16.900000000000002">+ Mevcut E-posta Hesap Eslestirme</tspan></text>
+</g>
+<g class="node" data-id="VER_CHK" data-label="E-posta Dogrulanmis mi?" data-shape="diamond">
+  <polygon points="1634.0790000000002,618.105 1738.5605,722.5865 1634.0790000000002,827.068 1529.5975000000003,722.5865" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1634.0790000000002" y="722.5865" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">E-posta Dogrulanmis mi?</text>
+</g>
+<g class="node" data-id="LOGIN_MAIL" data-label="Giris Dogrulama Maili
+(Ozel Sablon: login_otp)" data-shape="rectangle">
+  <rect x="1860.2534999999998" y="988.8679999999999" width="178.29399999999998" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1949.4004999999997" y="1015.7679999999999" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="1949.4004999999997" dy="-3.9000000000000012">Giris Dogrulama Maili</tspan><tspan x="1949.4004999999997" dy="16.900000000000002">(Ozel Sablon: login_otp)</tspan></text>
+</g>
+<g class="node" data-id="LOGIN_OTP" data-label="6 Haneli Login OTP Girisi
+(60sn Sayac / Tekrar Gonder / Max 5 Deneme)" data-shape="rectangle">
+  <rect x="2235.11225" y="1090.668" width="310.93300000000005" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2390.57875" y="1117.568" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="2390.57875" dy="-3.9000000000000012">6 Haneli Login OTP Girisi</tspan><tspan x="2390.57875" dy="16.900000000000002">(60sn Sayac / Tekrar Gonder / Max 5 Deneme)</tspan></text>
+</g>
+<g class="node" data-id="FP_EMAIL" data-label="E-posta Girisi
+(Notr Onay Mesaji)" data-shape="rectangle">
+  <rect x="1178.9295" y="697.3500833333334" width="149.395" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1253.627" y="724.2500833333334" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="1253.627" dy="-3.9000000000000012">E-posta Girisi</tspan><tspan x="1253.627" dy="16.900000000000002">(Notr Onay Mesaji)</tspan></text>
+</g>
+<g class="node" data-id="FP_MAIL" data-label="Sifre Sifirlama Maili
+(Ozel Sablon: password_reset)" data-shape="rectangle">
+  <rect x="1142.25" y="887.068" width="222.75399999999996" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1253.627" y="913.968" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="1253.627" dy="-3.9000000000000012">Sifre Sifirlama Maili</tspan><tspan x="1253.627" dy="16.900000000000002">(Ozel Sablon: password_reset)</tspan></text>
+</g>
+<g class="node" data-id="FP_CODE" data-label="6 Haneli Sifirlama Kodu
+(60sn Sayac / Tekrar Gonder / Max 5 Deneme)" data-shape="rectangle">
+  <rect x="1181.39375" y="988.8679999999999" width="310.93300000000005" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1336.86025" y="1015.7679999999999" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="1336.86025" dy="-3.9000000000000012">6 Haneli Sifirlama Kodu</tspan><tspan x="1336.86025" dy="16.900000000000002">(60sn Sayac / Tekrar Gonder / Max 5 Deneme)</tspan></text>
+</g>
+<g class="node" data-id="FP_NEW" data-label="Yeni Sifre Olusturma
+(Tum Eski Oturumlar Iptal Edilir)" data-shape="rectangle">
+  <rect x="1508.0685" y="1192.4679999999998" width="222.75399999999993" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1619.4455" y="1219.368" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="1619.4455" dy="-3.9000000000000012">Yeni Sifre Olusturma</tspan><tspan x="1619.4455" dy="16.900000000000002">(Tum Eski Oturumlar Iptal Edilir)</tspan></text>
+</g>
+<g class="node" data-id="ONB_CHK" data-label="ONB_CHK" data-shape="rectangle">
+  <rect x="2268.6186666666667" y="1434.5679999999998" width="102.71199999999999" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2319.974666666667" y="1453.0179999999998" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">ONB_CHK</text>
+</g>
+<g class="node" data-id="ONB" data-label="ONB" data-shape="rectangle">
+  <rect x="2215.298" y="1587.7679999999998" width="68.62599999999999" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2249.611" y="1606.2179999999998" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">ONB</text>
+</g>
+<g class="node" data-id="WELCOME_MAIL" data-label="Hos Geldiniz Maili
+(Ozel Sablon: welcome)" data-shape="rectangle">
+  <rect x="2161.946" y="1740.9679999999998" width="175.32999999999998" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2249.611" y="1767.868" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="2249.611" dy="-3.9000000000000012">Hos Geldiniz Maili</tspan><tspan x="2249.611" dy="16.900000000000002">(Ozel Sablon: welcome)</tspan></text>
+</g>
+<g class="node" data-id="HOME" data-label="HOME" data-shape="rectangle">
+  <rect x="2252.4621666666667" y="2375.4680000000003" width="79.741" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2292.3326666666667" y="2393.918" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">HOME</text>
+</g>
+<g class="node" data-id="CALC" data-label="3 Adimli Hesaplama (Rust Motoru)
+- Otomatik Taslak Kaydetme (Auto-Save)
+- Canli Sonuclar + Zorunlu Muhendis Uyarisi
+- Tek Tikla PDF / Yazdirilabilir Rapor" data-shape="rectangle">
+  <rect x="2303.3326666666667" y="2579.068" width="299.8179999999999" height="87.60000000000001" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2453.241666666667" y="2622.8680000000004" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="2453.241666666667" dy="-20.8">3 Adimli Hesaplama (Rust Motoru)</tspan><tspan x="2453.241666666667" dy="16.900000000000002">- Otomatik Taslak Kaydetme (Auto-Save)</tspan><tspan x="2453.241666666667" dy="16.900000000000002">- Canli Sonuclar + Zorunlu Muhendis Uyarisi</tspan><tspan x="2453.241666666667" dy="16.900000000000002">- Tek Tikla PDF / Yazdirilabilir Rapor</tspan></text>
+</g>
+<g class="node" data-id="NOTIF" data-label="Bildirim Merkezi
+- Okunmamis Rozeti
+- Liste + Tumunu Okundu Isaretle" data-shape="rectangle">
+  <rect x="2050.6866666666665" y="2460.3680000000004" width="231.64599999999996" height="70.7" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="2166.5096666666664" y="2495.7180000000003" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="2166.5096666666664" dy="-12.350000000000001">Bildirim Merkezi</tspan><tspan x="2166.5096666666664" dy="16.900000000000002">- Okunmamis Rozeti</tspan><tspan x="2166.5096666666664" dy="16.900000000000002">- Liste + Tumunu Okundu Isaretle</tspan></text>
+</g>
+<g class="node" data-id="PROF" data-label="Profil Ekrani" data-shape="rectangle">
+  <rect x="634.0074999999999" y="1549.0679999999998" width="115.30900000000001" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="691.6619999999999" y="1567.5179999999998" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Profil Ekrani</text>
+</g>
+<g class="node" data-id="PROF_INFO" data-label="Kisisel Bilgileri Guncelle
+(Ad Soyad, Ticari/Bireysel, Meslek)" data-shape="rectangle">
+  <rect x="134.5" y="1650.868" width="250.17099999999994" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="259.58549999999997" y="1677.768" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="259.58549999999997" dy="-3.9000000000000012">Kisisel Bilgileri Guncelle</tspan><tspan x="259.58549999999997" dy="16.900000000000002">(Ad Soyad, Ticari/Bireysel, Meslek)</tspan></text>
+</g>
+<g class="node" data-id="SETTINGS" data-label="Ayarlar
+- Tema: Acik / Koyu / Sistem
+- Sifre Degistir &amp; Tum Cihazlardan Cikis
+- Bildirim &amp; Duyuru Mail Tercihleri
+- Hesabi Sil (KVKK / Magaza Uyumlu)" data-shape="rectangle">
+  <rect x="412.67099999999994" y="1650.868" width="267.9549999999999" height="104.50000000000001" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="546.6484999999999" y="1703.118" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="546.6484999999999" dy="-29.250000000000004">Ayarlar</tspan><tspan x="546.6484999999999" dy="16.900000000000002">- Tema: Acik / Koyu / Sistem</tspan><tspan x="546.6484999999999" dy="16.900000000000002">- Sifre Degistir &amp; Tum Cihazlardan Cikis</tspan><tspan x="546.6484999999999" dy="16.900000000000002">- Bildirim &amp; Duyuru Mail Tercihleri</tspan><tspan x="546.6484999999999" dy="16.900000000000002">- Hesabi Sil (KVKK / Magaza Uyumlu)</tspan></text>
+</g>
+<g class="node" data-id="GUIDE" data-label="Rehber &amp; Destek
+- Kullanim Kilavuzu (TS 825 / TS 2164)
+- SSS
+- Destek / Hata Bildir Formu" data-shape="rectangle">
+  <rect x="708.6259999999999" y="1650.868" width="256.099" height="87.60000000000001" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="836.6754999999998" y="1694.668" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="836.6754999999998" dy="-20.8">Rehber &amp; Destek</tspan><tspan x="836.6754999999998" dy="16.900000000000002">- Kullanim Kilavuzu (TS 825 / TS 2164)</tspan><tspan x="836.6754999999998" dy="16.900000000000002">- SSS</tspan><tspan x="836.6754999999998" dy="16.900000000000002">- Destek / Hata Bildir Formu</tspan></text>
+</g>
+<g class="node" data-id="LOGOUT" data-label="Cikis Yap" data-shape="rectangle">
+  <rect x="992.7249999999999" y="1650.868" width="97.525" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1041.4875" y="1669.318" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Cikis Yap</text>
+</g>
+<g class="node" data-id="ADMIN" data-label="Kontrol Paneli (RBAC: Admin)
+- Bildirim Gonder (Tum / Segment / Tek Kisi)
+- Kritik Banner Duyurusu Yayinla
+- Ozel E-posta Gonder (Duyuru Izni Aciklara)
+- Destek Talepleri + Gonderim Loglari" data-shape="rectangle">
+  <rect x="1115.36225" y="1902.7679999999998" width="298.33599999999996" height="104.50000000000001" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1264.5302499999998" y="1955.0179999999998" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="1264.5302499999998" dy="-29.250000000000004">Kontrol Paneli (RBAC: Admin)</tspan><tspan x="1264.5302499999998" dy="16.900000000000002">- Bildirim Gonder (Tum / Segment / Tek Kisi)</tspan><tspan x="1264.5302499999998" dy="16.900000000000002">- Kritik Banner Duyurusu Yayinla</tspan><tspan x="1264.5302499999998" dy="16.900000000000002">- Ozel E-posta Gonder (Duyuru Izni Aciklara)</tspan><tspan x="1264.5302499999998" dy="16.900000000000002">- Destek Talepleri + Gonderim Loglari</tspan></text>
+</g>
+<g class="node" data-id="MAIL_ENGINE" data-label="Ozel E-posta Sablon Motoru
+- register_verify | login_otp
+- password_reset | welcome | admin_custom
+- SMTP/API + DEV Onizleme + email_logs" data-shape="rectangle">
+  <rect x="1295.5030833333333" y="2123.5679999999998" width="293.89" height="87.60000000000001" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1442.4480833333332" y="2167.368" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="1442.4480833333332" dy="-20.8">Ozel E-posta Sablon Motoru</tspan><tspan x="1442.4480833333332" dy="16.900000000000002">- register_verify | login_otp</tspan><tspan x="1442.4480833333332" dy="16.900000000000002">- password_reset | welcome | admin_custom</tspan><tspan x="1442.4480833333332" dy="16.900000000000002">- SMTP/API + DEV Onizleme + email_logs</tspan></text>
+</g>
+</svg>

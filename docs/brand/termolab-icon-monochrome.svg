@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <!-- Android 13+ Monochrome / PDF single-color mark -->
+  <g transform="translate(512 512) scale(0.76) translate(-512 -512)" fill="#0F172A">
+    <rect x="248" y="256" width="528" height="108" rx="54"/>
+    <rect x="458" y="340" width="108" height="278" rx="54"/>
+    <path d="M512 598 A102 102 0 1 0 512.1 598 Z M512 648 A52 52 0 1 1 511.9 648 Z" fill-rule="evenodd"/>
+    <circle cx="512" cy="700" r="32"/>
+    <rect x="614" y="434" width="104" height="28" rx="14"/>
+    <rect x="614" y="494" width="76" height="28" rx="14"/>
+    <rect x="614" y="554" width="104" height="28" rx="14"/>
+  </g>
+</svg>

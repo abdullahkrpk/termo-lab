@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "kind": "message-transfer",
+  "transferId": "678736bf-9c12-47ef-87f9-7f51205a4cd2",
+  "messageId": "678736bf-9c12-47ef-87f9-7f51205a4cd2",
+  "sender": {
+    "kind": "user"
+  },
+  "recipientAgentIds": [
+    "agent-b77211ea-8b04-48cd-be84-580a67c39060"
+  ],
+  "createdAt": "2026-12-14T23:12:22.973Z",
+  "attachments": [
+    {
+      "id": "eea3cd3a-f288-465f-ad7b-add5b0e4c866",
+      "name": "mermaid-diagram.svg",
+      "relativePath": "mermaid-diagram.svg",
+      "size": 47616,
+      "kind": "file",
+      "mimeType": "image/svg+xml",
+      "previewKind": "image",
+      "sha256": "0e83c24a25d3e912eb56458da58898bbc2e6c16d07a50f9aecfa0501b15ae3dd"
+    },
+    {
+      "id": "ae949c4e-9f13-4b06-9f7d-c1b68a6fa07f",
+      "name": "pasted-text.txt",
+      "relativePath": "pasted-text.txt",
+      "size": 9401,
+      "kind": "file",
+      "mimeType": "text/plain",
+      "previewKind": "text",
+      "sha256": "0c973d29eb9f3fecf506a1326ec7ec40bbf10f40acdd19b6d5e5a02cafcd5196"
+    },
+    {
+      "id": "6113b887-b16d-4a60-95b7-69738d1434f8",
+      "name": "pasted-text-2.txt",
+      "relativePath": "pasted-text-2.txt",
+      "size": 6698,
+      "kind": "file",
+      "mimeType": "text/plain",
+      "previewKind": "text",
+      "sha256": "e17b831dd2287832f6382abbd8cb3a73e4efaf791bab4814d3ec2628a3d0eabe"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+fastapi==0.129.0
+starlette==0.52.1
+pydantic==2.14.4
+httpx==0.28.1
+argon2-cffi==25.1.0
+a2wsgi==1.10.11

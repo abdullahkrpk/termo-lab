@@ -1,0 +1,89 @@
+# =============================================================================
+# TermoLab / Isı Kaybı Uygulaması — Açık Kaynak Depo
+# .gitignore
+# =============================================================================
+
+# --- İşletim sistemi / IDE ---
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+.classpath
+.project
+.settings/
+
+# --- Flutter / Dart ---
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+**/doc/api/
+**/ios/Flutter/.last_build_id
+app.*.symbols
+app.*.map.json
+.android/buil
+/android/app/debug
+/android/app/profile
+/android/app/release
+android/key.properties
+android/local.properties
+*.jks
+*.keystore
+
+# --- Python / FastAPI ---
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.hypothesis/
+.tox/
+.coverage
+htmlcov/
+*.egg-info/
+.eggs/
+venv/
+.venv/
+env/
+.env
+!.env.example
+
+# --- Rust / Cargo ---
+target/
+Cargo.lock
+*.rs.bak
+
+# --- SQLite veritabanları (gerçek DB depoya dahil edilmez) ---
+*.db
+*.db-shm
+*.db-wal
+*.bak
+!db/schema_v2.sql
+!db/migrate_v2_to_v3.sql
+!db/verify_schema_v2.py
+
+# --- cPanel / dağıtım artefaktları ---
+*.zip
+*.tar.gz
+/deploy/isi-kaybi-cpanel-linux-x64.zip
+.cpanel-build/
+
+# --- Yerel geliştirme yolları ve secretory ---
+*.env.local
+*.env.*.local
+config.local.dart
+
+# --- Dosya boyutu /
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*

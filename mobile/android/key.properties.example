@@ -1,0 +1,6 @@
+# Bu dosyayı `android/key.properties` olarak kopyalayıp kendi üretim keystore bilgilerinizle doldurun.
+# `android/key.properties` ve `*.jks` / `*.keystore` dosyalarını ASLA sürüm kontrolüne eklemeyin.
+storePassword=GUCLU_KEYSTORE_PAROLASI
+keyPassword=GUCLU_ANAHTAR_PAROLASI
+keyAlias=isikaybi-release
+storeFile=keystore/isikaybi-release.jks

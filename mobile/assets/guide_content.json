@@ -1,0 +1,220 @@
+{
+  "version": "1.0",
+  "updated_at": "2026-12-15",
+  "guide_sections": [
+    {
+      "id": "kayit",
+      "title": "Kayıt ve doğrulama kodu",
+      "body": "E-posta ve şifreyle kayıt olun, Kullanım Koşulları ve KVKK onay kutusunu işaretleyin. Duyuru e-postası kutusu ön seçili değildir. E-postanıza gelen 6 haneli kodu altı kutuya girin; panodan yapıştırma da çalışır. Kod 10 dakika geçerlidir, en fazla 5 kez denenir, 60 saniye sonra yeniden gönderilebilir.",
+      "steps": [
+        "Kayıt Ol ekranında e-posta ve şifrenizi girin.",
+        "Kullanım Koşulları ve KVKK onay kutusunu işaretleyin.",
+        "İsterseniz duyuru e-postası kutusunu işaretleyin; boş bırakırsanız duyuru maili almazsınız.",
+        "Kayıt Ol düğmesine basın ve e-postanıza gelen 6 haneli kodu girin.",
+        "Kod doğrulanınca oturum açılır ve ilk kurulum ekranı gelir."
+      ]
+    },
+    {
+      "id": "giris",
+      "title": "Giriş ve Login OTP",
+      "body": "Şifreniz doğru olsa bile doğrudan içeri alınmazsınız; e-postanıza giriş doğrulama kodu gelir. Kod girilmeden oturum açılmaz. Bu adım hesabınızı şifre hırsızlığına karşı korur ve kapatılamaz. Hesabınız henüz doğrulanmadıysa giriş denemesi sizi kilitlemez, yeni kod gönderilip doğrulama ekranına yönlendirilirsiniz.",
+      "steps": [
+        "E-posta ve şifrenizi girin.",
+        "E-postanıza gelen giriş kodunu altı kutuya yazın.",
+        "Kod doğrulanınca oturum açılır."
+      ]
+    },
+    {
+      "id": "sifre-sifirlama",
+      "title": "Şifremi unuttum",
+      "body": "Sıra sabittir: e-posta girin (nötr onay mesajı görünür), 6 haneli sıfırlama kodunu doğrulayın, yeni şifrenizi oluşturun. Şifre sıfırlanınca tüm eski oturumlar kapanır, ekran kapanır ve giriş sayfasına dönülür. Yeni şifre ve Login OTP ile giriş yaparsınız.",
+      "steps": [
+        "Şifremi Unuttum bağlantısına dokunun ve e-posta adresinizi girin.",
+        "E-postanıza gelen 6 haneli kodu girin.",
+        "Yeni şifrenizi oluşturun.",
+        "Giriş ekranında yeni şifre ve Login OTP ile oturum açın."
+      ]
+    },
+    {
+      "id": "ilk-kurulum",
+      "title": "İlk kurulum: üç alan",
+      "body": "İlk girişte ana ekrana geçmeden üç bilgi istenir: İsim Soyisim (2-80 karakter), Kullanım Tipi (Ticari veya Bireysel) ve Meslek Bilgisi. Meslek seçenekleri Makina Mühendisi, Tesisat Ustası / Tekniker, Mimar / İnşaat, Firma / Taahhüt, Öğrenci / Akademik ve Diğer. Firma adı ve MMO sicil no istenmez, saklanmaz. Üç alan sonradan Profil bölümünden güncellenebilir.",
+      "steps": [
+        "İsim soyisminizi yazın.",
+        "Ticari veya Bireysel seçeneğini işaretleyin.",
+        "Meslek grubunuzu seçin.",
+        "Kaydet düğmesine basın; hoş geldiniz e-postası gelir ve ana ekran açılır."
+      ]
+    },
+    {
+      "id": "yeni-hesap",
+      "title": "Yeni Hesap Başlat: Konum, Mahal, Sonuç",
+      "body": "Sihirbaz üç adımdır. Konum adımında proje adı, il ve ilçe seçilir; dış tasarım sıcaklığı ilçeden gelir ve dört şüpheli ilçede onay paneli açılır. Mahaller adımında mahal sıcaklığı ile duvar, pencere, kapı ve diğer elemanlar girilir. Sonuç adımında mahal bazında ısı kaybı, radyatör önerisi ve malzeme listesi görünür; tek tıkla yazdırılabilir rapor alınır.",
+      "steps": [
+        "Ana ekranda Yeni Hesap Başlat düğmesine basın.",
+        "Proje adını yazın, il ve ilçeyi seçin, işletme modu ve kat sayısını girin.",
+        "Mahal adı ve iç sıcaklığını girin; duvar, pencere ve kapıları ekleyin.",
+        "Mahal ekle ve hesapla düğmesine basın.",
+        "Sonucu kontrol edin ve raporu açın."
+      ]
+    },
+    {
+      "id": "proje-yonetimi",
+      "title": "Proje arama, çoğaltma ve otomatik kayıt",
+      "body": "Proje listesindeki arama kutusu ada ve konuma göre filtreler. Çoğalt düğmesi mahalleri ve elemanları kopyalayarak yeni proje açar; özgün proje değişmez. Hesaplama ekranındaki değişiklikler otomatik taslak olarak kaydedilir ve son kayıt saati görünür. Silme onay ister ve kalıcıdır; proje, mahaller, elemanlar ve hesap anlık görüntüleri birlikte silinir. İlk girişte sahte veya örnek proje gösterilmez.",
+      "steps": [
+        "Proje listesinde arama kutusuna ad veya konum yazın.",
+        "Çoğalt ile kopya oluşturun, yeni projede konumu ve ölçüleri değiştirin.",
+        "Hesaplama ekranında son kayıt saatini kontrol edin.",
+        "Silmek için projeyi açıp sil düğmesine basın ve onaylayın."
+      ]
+    },
+    {
+      "id": "hizli-araclar",
+      "title": "Hızlı araçlar",
+      "body": "Araçlar sekmesinde sekiz araç vardır: Yalıtım U değeri, Radyatör, Kazan / kombi, Boru çapı, Basınç ve pompa, Yerden ısıtma, Isı pompası ve Doğalgaz ön hesap. Hepsi Rust hesap motorunu kullanır ve sonuç kartında sorumluluk uyarısı taşır. Sıfır veya negatif çap, yoğunluk, viskozite gibi değerler reddedilir; hesap yarım sonuç üretmez.",
+      "steps": [
+        "Araçlar sekmesini açın.",
+        "Aracı seçin ve istenen değerleri girin.",
+        "Hesapla düğmesine basın.",
+        "Sonuç kartındaki uyarıyı ve sınır değerleri kontrol edin."
+      ]
+    },
+    {
+      "id": "profil-ayarlar",
+      "title": "Tema, bildirim ve hesap yönetimi",
+      "body": "Profil ekranında kişisel bilgiler, ayarlar, rehber ve çıkış bölümleri vardır. Tema Açık, Koyu veya Sistem olarak seçilir ve hesabınıza kaydedilir. Şifre değiştirme, tüm cihazlardan çıkış, bildirim tercihleri ve hesap silme burada. Hesabı Sil için HESABIMI SIL yazıp şifrenizi girmeniz gerekir; işlem geri alınamaz. Güvenlik ve OTP e-postaları kapatılamaz, duyuru e-postası kapatılabilir.",
+      "steps": [
+        "Profil avatarına dokunun.",
+        "Kişisel Bilgiler bölümünde üç alanı güncelleyin.",
+        "Ayarlar bölümünde temayı ve bildirim tercihlerini seçin.",
+        "Hesabı silmek için HESABIMI SIL yazıp şifrenizi onaylayın."
+      ]
+    },
+    {
+      "id": "destek",
+      "title": "Bildirimler ve destek",
+      "body": "Üst bardaki zil okunmamış bildirim sayısını gösterir; tek bildirim veya Tümünü okundu işaretle ile liste temizlenir. Yönetici kritik duyuru yayınlarsa üst barın altında ince bir uyarı şeridi görünür. Destek / Hata Bildir formunda konu, başlık ve mesaj doldurulur; talep yönetici kontrol paneline düşer.",
+      "steps": [
+        "Zile dokunarak bildirim merkezini açın.",
+        "Bildirimi okuyun veya Tümünü okundu işaretle düğmesini kullanın.",
+        "Profil içindeki Rehber ve Destek bölümünden formu doldurun.",
+        "Gönder düğmesine basın."
+      ]
+    }
+  ],
+  "usage_guide": [
+    { "title": "Kayıt ve doğrulama", "body": "E-posta ve şifreyle kayıt olun, koşulları onaylayın, gelen 6 haneli kodu girin." },
+    { "title": "Giriş ve Login OTP", "body": "Şifre doğruysa e-postanıza giriş kodu gelir; kod girilmeden oturum açılmaz." },
+    { "title": "İlk kurulum", "body": "İsim soyisim, kullanım tipi ve meslek bilgisini doldurun. Firma adı ve MMO sicil no istenmez." },
+    { "title": "Yeni Hesap Başlat", "body": "Konum, mahal ve elemanları girin; sonucu görüp yazdırılabilir raporu alın." },
+    { "title": "Proje yönetimi", "body": "Projeleri arayın, çoğaltın veya onay vererek silin. Taslaklar otomatik kaydedilir." },
+    { "title": "Hızlı araçlar", "body": "Sekiz araç aynı Rust motorunu kullanır; her sonuç kartında sorumluluk uyarısı vardır." },
+    { "title": "Tema ve hesap", "body": "Profil bölümünden tema, şifre, bildirim tercihi ve hesap silme işlemlerini yönetin." }
+  ],
+  "ts_summary": [
+    {
+      "title": "Dış tasarım sıcaklığı",
+      "body": "TS 2164 Ek-2 listesinden ilçeye göre gelir ve ısı kaybının en büyük çarpanıdır."
+    },
+    {
+      "title": "Dört şüpheli ilçe",
+      "body": "Kahta (ham 9R, öneri -9 °C), Bozcaada (ham -15 °C, öneri -3 °C), Kuşadası (ham -15 °C, öneri -3 °C) ve Yunak (ham -2 °C, öneri -12 °C) onay ister. Ham değerle sessiz hesap yapılmaz."
+    },
+    {
+      "title": "Kıyı alternatifi",
+      "body": "Bozcaada ve Kuşadası için 0 °C kıyı değeri mühendis kararıyla seçilebilir; emniyetli varsayılan -3 °C'dir."
+    },
+    {
+      "title": "U ve K değeri",
+      "body": "1/K = 1/α_iç + Σ(kalınlık / λ) + 1/α_dış ve U = K × 1.163. Ara değerler yuvarlanmaz, yuvarlama yalnız gösterimde yapılır."
+    },
+    {
+      "title": "Net alan kuralı",
+      "body": "Net alan = brüt alan - boşluk alanı. Sıfır veya negatifse hesap INVALID_NET_AREA hatasıyla durur. 0 °C geçerli bir sıcaklıktır."
+    },
+    {
+      "title": "EN 442 radyatör",
+      "body": "Gövde uzunluğu 100 mm'ye yukarı yuvarlanır, alt sınır 400 mm'dir. 2000 mm üstü gövde parçalara bölünür ve vana, dönüş, purjör, konsol adetleri parça sayısıyla çarpılır."
+    },
+    {
+      "title": "Boru ve pompa",
+      "body": "Hız sınırını sağlayan ilk çap seçilir; hiçbiri sağlamıyorsa son çap uygun gibi gösterilmez. Basınç kaybı Darcy-Weisbach ile, pompa debi %5 ve basma %10 emniyet payıyla önerilir."
+    },
+    {
+      "title": "Yerden ısıtma ve doğalgaz",
+      "body": "Yerden ısıtma TS EN 1264'e göre boru metrajı ve devre sayısı verir. Doğalgaz ön hesabı yalnız 50 mbar ve altı içindir; 50 mbar üstü reddedilir."
+    },
+    {
+      "title": "Sorumluluk sınırı",
+      "body": "Tüm çıktılar ön hesaplamadır. Rapor, imzalı ve denetlenmiş ruhsat projesi yerine geçmez."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Girişte neden ayrıca kod (Login OTP) istiyor?",
+      "a": "Şifre tek başına yeterli koruma değildir. Şifreniz çalınsa bile kod e-posta kutunuza geldiği için hesaba giremezsiniz. Bu adım her e-posta girişinde zorunludur ve kapatılamaz."
+    },
+    {
+      "q": "Doğrulama kodu gelmezse ne yapmalıyım?",
+      "a": "Önce spam klasörüne bakın. 60 saniye sonra Kodu Tekrar Gönder düğmesi açılır. Kodu 10 dakika içinde girin; en fazla 5 deneme vardır. Beşinci hatalı denemede kod iptal olur, yeni kod isteyin. Hesabınız kilitlenmez."
+    },
+    {
+      "q": "Şifremi unuttum, hangi sırayı izlemeliyim?",
+      "a": "E-posta girin, gelen 6 haneli kodu doğrulayın, yeni şifrenizi oluşturun. Ekran kapanıp giriş sayfasına döner. Yeni şifre ve Login OTP ile giriş yapın. Şifre sıfırlanınca eski oturumların hepsi kapanır."
+    },
+    {
+      "q": "Firma adı ve MMO sicil no neden istenmiyor?",
+      "a": "Hesap için gerekli değildir ve kişisel veri yükünü artırır. Uygulama firma adı, MMO sicil no veya varsayılan il istemez ve saklamaz. İl seçimi her projede ayrıca yapılır; rapor bu bilgiler olmadan üretilir."
+    },
+    {
+      "q": "Dört ilçe uyarısı nedir?",
+      "a": "Kahta, Bozcaada, Kuşadası ve Yunak kayıtları kaynak TS 2164 Ek-2 tablosunda hatalı basılmıştır. Örneğin Kahta +9 °C görünür, doğrusu -9 °C'dir. Uygulama ham değeri sessizce kullanmaz, onay paneli açar ve doğrulanmış öneriyi sunar. Onay vermeden hesap yapılmaz."
+    },
+    {
+      "q": "Bozcaada ve Kuşadası'nda -3 °C mi, 0 °C mi kullanmalıyım?",
+      "a": "İkisi de savunulabilir. -3 °C emniyetli varsayılandır ve il merkeziyle uyumludur. Kıyıya çok yakın ılıman bir noktada 0 °C kullanabilirsiniz. Karar, projenin rakımı ve yerel meteoroloji verisiyle yetkili mühendise aittir. Seçilen değer rapora işlenir."
+    },
+    {
+      "q": "Verdiğim alanlar hatalıysa ne olur?",
+      "a": "Boşluk alanı brüt alandan büyükse hesap INVALID_NET_AREA hatasıyla durur. Negatif veya sıfır kalınlık, çap, yoğunluk gibi değerler reddedilir. Hata mesajı sorunlu alanı söyler; hesap yarım sonuç üretmez."
+    },
+    {
+      "q": "Radyatör neden 100 mm'ye yuvarlanıyor, 2000 mm üstü neden bölünüyor?",
+      "a": "Standart radyatör boyları 100 mm adımlarla üretilir; yukarı yuvarlama kapasitenin altında kalmamak içindir. 2000 mm üstü tek gövde taşımada ve montajda sorun çıkarır, vana ve purjör dengesi bozulur. Bu yüzden gövde bölünür ve malzeme listesi parça sayısıyla çarpılır."
+    },
+    {
+      "q": "Sonucu doğrudan ruhsat projesinde kullanabilir miyim?",
+      "a": "Hayır. Uygulama ön hesaplama üretir. Yapı ruhsatı ve uygulama projesi, odasına kayıtlı yetkili makine mühendisinin hazırladığı, imzaladığı ve denetimden geçen proje olmalıdır. Rapor imza veya onay yerine geçmez."
+    },
+    {
+      "q": "Verilerim nerede tutuluyor, hesabımı silersem ne olur?",
+      "a": "Veriler hesabınıza bağlı olarak uygulamanın veritabanında tutulur; her kullanıcı yalnız kendi kayıtlarını görür. Hesabı Sil işleminde HESABIMI SIL yazıp şifrenizi onaylarsınız. Hesap, projeler, mahaller ve hesaplar kalıcı olarak silinir. E-posta gönderim kayıtları kişiyi tanımlamayacak biçimde anonimleştirilir. İşlem geri alınamaz."
+    },
+    {
+      "q": "Duyuru e-postalarını kapatabilir miyim?",
+      "a": "Evet. Profil, Ayarlar, Bildirim tercihleri bölümünden duyuru e-postasını kapatabilirsiniz. Kayıt, giriş ve şifre sıfırlama e-postaları güvenlik için zorunludur ve kapatılamaz."
+    },
+    {
+      "q": "Google ile giriş çalışmıyor, ne yapmalıyım?",
+      "a": "Google girişi hizmet yapılandırmasına bağlıdır. Yapılandırılmadığında uygulama açık bir hata mesajı gösterir ve sahte oturum açmaz. Bu sırada e-posta ve şifreyle giriş yapabilirsiniz. Sorun sürerse Destek formundan bildirin."
+    },
+    {
+      "q": "Aynı projeyi başka bir bina için nasıl kullanırım?",
+      "a": "Proje listesinde Çoğalt ile kopya oluşturun. Mahaller ve elemanlar kopyalanır. Yeni projede konumu ve ölçüleri değiştirin. Özgün proje olduğu gibi kalır."
+    },
+    {
+      "q": "Çalışmamı kaydetmeyi unuttum, ne oldu?",
+      "a": "Hesaplama ekranındaki değişiklikler otomatik taslak olarak kaydedilir ve son kayıt saati görünür. Büyük değişikliklerden sonra sonucu bir kez hesaplayıp raporu almanız önerilir."
+    },
+    {
+      "q": "Hızlı araçlardaki sonuç proje hesabıyla neden küçük fark gösteriyor?",
+      "a": "Hızlı araçlar tek bir hesabı örnek varsayımlarla yapar; proje hesabı mahal, yön, kat ve sızıntı verilerini birlikte işler. Fark normaldir. Nihai değer için proje hesabını kullanın."
+    },
+    {
+      "q": "Hata bildirimi nereye gidiyor?",
+      "a": "Profil, Rehber ve Destek bölümündeki Destek / Hata Bildir formuyla gönderdiğiniz talep yönetici kontrol paneline düşer. Konu, başlık ve mesaj alanlarını doldurmanız yeterlidir."
+    }
+  ],
+  "disclaimer": "Ön hesaplama sonucudur, nihai onay yetkili mühendisin sorumluluğundadır."
+}

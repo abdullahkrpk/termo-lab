@@ -1,0 +1,34 @@
+name: isi_kaybi_v2
+description: "TermoLab — Isı Kaybı ve Tesisat Hesaplama Uygulaması (TS 825 / TS 2164 / EN 442 — Rust FFI)"
+publish_to: 'none'
+version: 2.0.0+1
+
+environment:
+  sdk: ^3.10.8
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  ffi: ^2.1.3
+  http: ^1.2.2
+  flutter_secure_storage: ^9.2.2
+  pdf: ^3.11.1
+  printing: ^5.13.4
+
+dependency_overrides:
+  archive: ^4.0.10
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/guide_content.json
+    - assets/images/termolab_logo.png
+    - assets/fonts/Roboto-Regular.ttf
+    - assets/fonts/Roboto-Bold.ttf
