@@ -84,6 +84,15 @@ Gerçek kullanıcı veritabanı (`isi_kaybi_v2.db`) depoya dahil **değildir**.
 
 Güvenlik bildirimi için [`SECURITY.md`](SECURITY.md) dosyasına bakın.
 
+## Katkıda Bulunanlar
+
+Bu proje insan mühendisliği ve yapay zekâ iş birliği ile geliştirilmiştir:
+
+- **Abdullah Kırpık** ([@abdullahkrpk](https://github.com/abdullahkrpk)) — Proje Sahibi & Mühendislik
+- **Claude** (Anthropic) — Mimari & Geliştirme Katkısı
+- **Gemini** (Google) — Arayüz, Dağıtım & Optimizasyon Katkısı
+- **GPT** (OpenAI) — Geliştirme & Teknik Katkı
+
 ## Lisans
 
 [MIT Lisansı](LICENSE).
@@ -98,5 +107,12 @@ TermoLab — Heat Loss and Installation Calculation Application.
 - Backend: FastAPI/Python, SQLite WAL
 - Physics engine: Rust `isi-kaybi-engine` (dart:ffi)
 - Auth: Email/password + OTP, optional Google OAuth
+
+### Contributors
+
+- **Abdullah Kırpık** ([@abdullahkrpk](https://github.com/abdullahkrpk))
+- **Claude** (Anthropic)
+- **Gemini** (Google)
+- **GPT** (OpenAI)
 
 See the Turkish section above for setup instructions. Contributions welcome.
